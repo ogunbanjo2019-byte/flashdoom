@@ -1,1 +1,1 @@
-window.FLASHDOOM_API_BASE = "https://flashdom-backend.onrender.com";
+window.FLASHDOOM_API_BASE = "https://flashdoom-backend.onrender.com";
